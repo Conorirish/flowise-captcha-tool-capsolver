@@ -1,0 +1,12 @@
+{
+  "content_type": "agent",
+  "keyword": "Flowise CAPTCHA automation node",
+  "keyword_row": 69,
+  "title": "How to Add a CAPTCHA Tool to Flowise with CapSolver",
+  "slug": "flowise-captcha-tool-capsolver",
+  "framework": "Flowise",
+  "problem_statement": "Flowise agents need a typed custom-tool boundary when an authorized browser action encounters CAPTCHA",
+  "value": "a Flowise custom-tool contract with validated inputs and normalized solver results",
+  "agent_keyword": "Flowise CAPTCHA automation node",
+  "scenario_keyword": null
+}

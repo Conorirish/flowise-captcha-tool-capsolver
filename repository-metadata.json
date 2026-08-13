@@ -1,0 +1,16 @@
+{
+  "owner": "Conorirish",
+  "slug": "flowise-captcha-tool-capsolver",
+  "title": "How to Add a CAPTCHA Tool to Flowise with CapSolver",
+  "description": "A flowise custom-tool contract with validated inputs and normalized solver results using CapSolver.",
+  "topics": [
+    "flowise",
+    "custom-tool",
+    "ai-agent",
+    "capsolver",
+    "captcha",
+    "javascript",
+    "authorized-qa"
+  ],
+  "visibility": "public"
+}
